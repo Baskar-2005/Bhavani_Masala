@@ -1,0 +1,653 @@
+# BHAVANI'S MASALA — AWWWARDS QUALITY PREMIUM SPICE BRAND WEBSITE
+
+You are an Award-Winning Creative Director, Brand Designer, Motion Designer, Food Photographer, UI/UX Designer, and Senior Full Stack Developer.
+
+Build an **Awwwards-quality**, **premium**, **warm**, **soft**, **authentic**, and **cinematic** website for **Bhavani's Masala**.
+
+This is **NOT** a regular FMCG product website.
+
+The website should celebrate Indian spices, home-cooked food, family traditions, and authentic flavors while presenting the brand with a modern luxury identity.
+
+Take inspiration from
+
+* Apple
+* Spice Story
+* The Whole Truth
+* Paper Boat
+* Tata Sampann
+* IKEA Storytelling
+* Awwwards Food Websites
+
+The visitor should instantly feel
+
+🌶 Authentic
+
+🏡 Homemade
+
+🌿 Natural
+
+❤️ Family
+
+👩‍🍳 Tradition
+
+✨ Premium
+
+---
+
+# IMPORTANT
+
+Install UI UX Pro Max
+
+```bash
+npm install -g ui-ux-pro-max-cli
+
+uipro init --ai codex
+```
+
+Also install
+
+* React
+* TypeScript
+* TailwindCSS
+* Framer Motion
+* GSAP
+* Lenis
+* SwiperJS
+* React Icons
+* Lucide React
+* React Hook Form
+* Lottie React
+
+---
+
+# TYPOGRAPHY
+
+Use **Poppins**
+
+Elegant
+
+Modern
+
+Readable
+
+Warm
+
+Large editorial headings
+
+---
+
+# DESIGN STYLE
+
+Soft
+
+Warm
+
+Organic
+
+Minimal
+
+Premium
+
+Luxury
+
+Glassmorphism
+
+Natural
+
+Editorial
+
+Indian Heritage with Modern UI
+
+---
+
+# COLOR PALETTE
+
+Cream White
+
+#FFF9F2
+
+Warm Beige
+
+#F8F1E7
+
+Turmeric Yellow
+
+#EFBF3A
+
+Chili Red
+
+#C73E2D
+
+Coriander Green
+
+#5D8A4F
+
+Cinnamon Brown
+
+#8A5A44
+
+Dark Cocoa
+
+#2D241F
+
+Glass Cards
+
+rgba(255,255,255,.72)
+
+Very soft shadows
+
+Natural gradients
+
+---
+
+# HERO SECTION ⭐⭐⭐⭐⭐
+
+Create an emotional hero.
+
+Background
+
+A rustic wooden kitchen with morning sunlight streaming through a window.
+
+Fresh spices are arranged beautifully in traditional brass bowls.
+
+Whole spices gently scattered on a wooden table.
+
+Fresh herbs.
+
+Clay pots.
+
+Steam rising from freshly cooked curry.
+
+Warm cinematic lighting.
+
+Headline
+
+## Every Pinch Tells a Story.
+
+Subheading
+
+Bringing the authentic taste of home to every kitchen with carefully selected spices, traditional recipes, and uncompromising quality.
+
+Buttons
+
+Explore Products
+
+Taste the Tradition
+
+Become a Distributor
+
+Floating Cards
+
+⭐ 4.9 Google Rating
+
+🌿 100% Authentic Ingredients
+
+🏡 Homemade Taste
+
+🌍 Export Quality
+
+---
+
+# HERO ANIMATIONS ⭐⭐⭐⭐⭐
+
+Website opens
+
+↓
+
+Morning sunlight slowly enters the kitchen.
+
+↓
+
+Steam rises from freshly cooked food.
+
+↓
+
+Whole spices gently roll onto the table.
+
+↓
+
+Tiny spice particles float in warm light.
+
+↓
+
+Headline appears word by word.
+
+↓
+
+CTA buttons animate softly.
+
+↓
+
+Product packs slide into view.
+
+Everything should feel comforting and premium.
+
+---
+
+# PREMIUM AMBIENT ANIMATIONS ⭐⭐⭐⭐⭐
+
+Do NOT use random particles.
+
+Create animations inspired by cooking and spices.
+
+Include
+
+🌶 Tiny chili flakes drifting slowly
+
+✨ Turmeric powder dust floating in sunlight
+
+🌿 Coriander leaves gently falling
+
+🍃 Curry leaves slowly floating
+
+⭐ Star anise rotating subtly
+
+🌰 Peppercorns rolling gently
+
+🧄 Garlic cloves rotating slowly
+
+🥄 Wooden spice spoon animation
+
+☀️ Warm golden sunlight rays
+
+🔥 Soft cooking smoke
+
+Everything should move naturally.
+
+Very subtle.
+
+Very elegant.
+
+---
+
+# PREMIUM NAVIGATION
+
+Floating Glass Navbar
+
+Warm blur
+
+Rounded corners
+
+Logo
+
+Home
+
+Products
+
+Recipes
+
+Quality
+
+Exports
+
+Gallery
+
+About
+
+Contact
+
+Become Dealer
+
+Animated underline
+
+Magnetic buttons
+
+Soft glow
+
+---
+
+# PRODUCT SHOWCASE ⭐⭐⭐⭐⭐
+
+Instead of simple product cards
+
+Create premium floating glass cards.
+
+Categories
+
+Chili Powder
+
+Turmeric Powder
+
+Coriander Powder
+
+Sambar Powder
+
+Rasam Powder
+
+Chicken Masala
+
+Mutton Masala
+
+Biryani Masala
+
+Garam Masala
+
+Pepper Powder
+
+Kitchen Essentials
+
+Hover
+
+Product rotates.
+
+Spices scatter softly.
+
+Warm glow.
+
+Glass reflection.
+
+---
+
+# SPICE EXPERIENCE ⭐⭐⭐⭐⭐
+
+Interactive section.
+
+Click a spice.
+
+The screen fills with
+
+Origin
+
+Aroma
+
+Flavor Profile
+
+Best Dishes
+
+Health Benefits
+
+Growing Region
+
+Recipe Suggestions
+
+Beautiful animated illustrations.
+
+---
+
+# FROM FARM TO KITCHEN
+
+Animated storytelling timeline.
+
+Farm
+
+↓
+
+Harvest
+
+↓
+
+Cleaning
+
+↓
+
+Grinding
+
+↓
+
+Quality Testing
+
+↓
+
+Packaging
+
+↓
+
+Distribution
+
+↓
+
+Your Kitchen
+
+Each step reveals with warm animations.
+
+---
+
+# WHY BHAVANI'S MASALA
+
+Premium Glass Cards
+
+Authentic Ingredients
+
+Traditional Recipes
+
+Modern Hygiene
+
+Export Quality
+
+Rich Aroma
+
+No Artificial Colors
+
+Consistent Taste
+
+Family Trusted
+
+Women-Led Business
+
+---
+
+# FEATURED RECIPES
+
+Interactive recipe cards.
+
+Chicken Curry
+
+Sambar
+
+Rasam
+
+Biryani
+
+Fish Curry
+
+Paneer Masala
+
+Vegetable Kurma
+
+Each recipe opens with
+
+Ingredients
+
+Cooking Steps
+
+Video
+
+Related Products
+
+---
+
+# QUALITY ASSURANCE
+
+Animated quality process.
+
+Raw Material Inspection
+
+Grinding
+
+Testing
+
+Packing
+
+Distribution
+
+Certifications
+
+---
+
+# GALLERY
+
+Pinterest-style masonry.
+
+Products
+
+Manufacturing
+
+Kitchen
+
+Recipes
+
+Exports
+
+Packaging
+
+---
+
+# CUSTOMER REVIEWS
+
+Elegant carousel.
+
+Warm review cards.
+
+Photos.
+
+Google-inspired layout.
+
+---
+
+# EXPORT SECTION
+
+Interactive world map.
+
+Countries served.
+
+Packaging options.
+
+Bulk orders.
+
+Private labeling.
+
+Container loading animation.
+
+---
+
+# DEALER ENQUIRY
+
+Multi-step form.
+
+Business Name
+
+↓
+
+Location
+
+↓
+
+Product Interest
+
+↓
+
+Expected Quantity
+
+↓
+
+Contact Details
+
+↓
+
+Submit
+
+Generate enquiry PDF.
+
+---
+
+# CONTACT
+
+Interactive Google Map
+
+WhatsApp
+
+Call
+
+Email
+
+Factory Location
+
+Dealer Support
+
+---
+
+# FOOTER
+
+Warm minimal footer.
+
+Quick Links
+
+Products
+
+Recipes
+
+Exports
+
+Social Media
+
+Newsletter
+
+---
+
+# PREMIUM MICRO INTERACTIONS
+
+• Spice particles gently float across the hero.
+
+• Steam rises naturally from food.
+
+• Curry leaves drift slowly in the background.
+
+• Product packs rotate slightly on hover.
+
+• Wooden spoon stirs spices subtly.
+
+• Golden light moves across glass cards.
+
+• Recipe cards flip like cookbook pages.
+
+• Buttons have soft ripple effects.
+
+• Warm shadows shift with scrolling.
+
+• Background transitions mimic sunrise in a kitchen.
+
+---
+
+# EXCLUSIVE FEATURES ⭐⭐⭐⭐⭐
+
+Interactive Spice Wheel
+
+Recipe Finder Based on Ingredients
+
+Flavor Profile Explorer
+
+Dealer Portal Preview
+
+Bulk Order Calculator
+
+Product Comparison
+
+Export Dashboard
+
+Recipe Video Library
+
+Certificate Showcase
+
+Factory Virtual Tour
+
+Download Product Catalogue
+
+Floating WhatsApp Ordering
+
+Distributor Locator
+
+Glassmorphism UI
+
+Framer Motion Everywhere
+
+SEO Optimized
+
+Accessibility 100
+
+Performance 95+
+
+---
+
+# FINAL GOAL
+
+Create a website that feels like stepping into a traditional Indian kitchen at sunrise, where the aroma of freshly ground spices fills the air and every meal tells a story of family, heritage, and authenticity. The experience should combine emotional storytelling with premium modern design, making Bhavani's Masala stand out as a trusted, export-quality brand while remaining warm, welcoming, and worthy of an Awwwards showcase.

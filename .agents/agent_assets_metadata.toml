@@ -1,0 +1,56 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "ZInAZslEBkO04cR0vAkml"
+uri = "file://artifacts/bhavanis-masala/public/hero-bg.png"
+type = "image"
+title = "Hero Indian kitchen sunrise"
+
+[[generated]]
+id = "gtg5KXY51sQnZ-d7RYNcB"
+uri = "file://artifacts/bhavanis-masala/public/spice-collection.png"
+type = "image"
+title = "Premium spice collection"
+
+[[generated]]
+id = "TZO6fAQWhrG04p3FJeNoH"
+uri = "file://artifacts/bhavanis-masala/public/spice-farm.png"
+type = "image"
+title = "Indian spice farm"
+
+[[generated]]
+id = "yzCDgABhy76-9PbTxJWO2"
+uri = "file://artifacts/bhavanis-masala/public/meal-spread.png"
+type = "image"
+title = "South Indian meal spread"
+
+[[generated]]
+id = "Xt2lDV5rJDUlV_QPT_2iB"
+uri = "file://artifacts/bhavanis-masala/public/quality-lab.png"
+type = "image"
+title = "Modern spice quality lab"
+
+[[generated]]
+id = "X21zq-_JdSI3xZhcf-sMs"
+uri = "file://artifacts/bhavanis-masala/public/gallery-1.png"
+type = "image"
+title = "Spices in terracotta bowls"
+
+[[generated]]
+id = "Xliq79XsALj8u462hYyJI"
+uri = "file://artifacts/bhavanis-masala/public/gallery-2.png"
+type = "image"
+title = "Woman cooking curry"
+
+[[generated]]
+id = "yhOpiVEsZsoxRLA4axUbj"
+uri = "file://artifacts/bhavanis-masala/public/gallery-3.png"
+type = "image"
+title = "Premium spice packets"
+
+[[generated]]
+id = "cvV8caNf18YDQTvuR4cpu"
+uri = "file://artifacts/bhavanis-masala/public/gallery-4.png"
+type = "image"
+title = "Family gathering Indian food"
