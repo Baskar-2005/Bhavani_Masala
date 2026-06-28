@@ -4,6 +4,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
 import { useState } from "react";
+import { AnimatePresence } from "framer-motion";
 
 import { CartProvider } from "@/contexts/CartContext";
 
@@ -31,13 +32,18 @@ function Home() {
   const [heroReady, setHeroReady] = useState(false);
 
   function handleLoadComplete() {
+    // Remove the loader — AnimatePresence will play exit animations before unmounting.
+    // Start hero animations slightly after so content appears as the panels sweep away.
     setIsLoading(false);
-    setHeroReady(true);
+    setTimeout(() => setHeroReady(true), 150);
   }
 
   return (
     <div className="min-h-screen bg-background w-full overflow-x-hidden font-sans">
-      {isLoading && <LoadingScreen onComplete={handleLoadComplete} />}
+      {/* AnimatePresence lets LoadingScreen run its exit animation fully before unmounting */}
+      <AnimatePresence>
+        {isLoading && <LoadingScreen key="loader" onComplete={handleLoadComplete} />}
+      </AnimatePresence>
 
       <FallingElements />
       <Navbar />
