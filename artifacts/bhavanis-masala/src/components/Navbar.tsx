@@ -1,8 +1,16 @@
 import { useState, useEffect } from "react";
-import { motion } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ShoppingCart } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useCartContext } from "@/contexts/CartContext";
+
+const links = [
+  { label: "Home", href: "#home" },
+  { label: "Products", href: "#products" },
+  { label: "Recipes", href: "#recipes" },
+  { label: "Gallery", href: "#gallery" },
+  { label: "About", href: "#about" },
+];
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -10,117 +18,171 @@ export function Navbar() {
   const { totalItems, setIsDrawerOpen } = useCartContext();
 
   useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY >= 80);
-    };
-    window.addEventListener("scroll", handleScroll);
+    const handleScroll = () => setScrolled(window.scrollY >= 80);
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const links = ["Home", "Products", "Recipes", "Quality", "Exports", "Gallery", "About", "Contact"];
-
   return (
-    <motion.header
-      layout
-      className={`fixed left-0 right-0 z-40 transition-all duration-500 ease-in-out ${
-        scrolled ? "top-4" : "top-0 py-6"
-      }`}
-    >
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <motion.div
-          layout
-          className={`mx-auto flex items-center justify-between transition-all duration-500 ${
-            scrolled 
-              ? "max-w-5xl rounded-full px-6 py-3 shadow-lg bg-[#F8F1E7]/82 backdrop-blur-[20px] border border-white/40" 
-              : "max-w-7xl px-0 bg-transparent border-transparent"
-          }`}
-        >
-          {/* Logo */}
-          <div className="flex items-center gap-2 cursor-pointer relative group">
-            <svg width="32" height="32" viewBox="0 0 32 32" className="text-[#EFBF3A] shrink-0" fill="currentColor">
-              <path d="M16 2C16 2 8 10 8 18C8 22.4183 11.5817 26 16 26C20.4183 26 24 22.4183 24 18C24 10 16 2 16 2Z" />
-              <circle cx="16" cy="20" r="3" fill="#C73E2D" />
-            </svg>
-            <div className="flex flex-col relative">
-              <span className={`font-serif italic font-semibold text-xl leading-none transition-colors ${scrolled ? 'text-[#C73E2D]' : 'text-[#FFF9F2]'}`}>
-                Bhavani's
-              </span>
-              <div className="h-[2px] bg-[#EFBF3A] w-full mt-0.5"></div>
-              <span className={`font-sans font-black tracking-widest text-[0.65rem] leading-none mt-1 transition-colors ${scrolled ? 'text-[#2D241F]' : 'text-[#EFBF3A]'}`}>
-                MASALA
-              </span>
-            </div>
-          </div>
+    <>
+      <motion.header
+        className={`fixed left-0 right-0 z-40 transition-all duration-500 ${
+          scrolled ? "top-3" : "top-0 py-5"
+        }`}
+      >
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div
+            className={`mx-auto flex items-center justify-between transition-all duration-500 ${
+              scrolled
+                ? "max-w-5xl rounded-full px-6 py-3 shadow-xl border border-white/30"
+                : "max-w-7xl px-2"
+            }`}
+            style={
+              scrolled
+                ? { background: "rgba(248,241,231,0.88)", backdropFilter: "blur(22px)" }
+                : { background: "transparent" }
+            }
+          >
+            {/* Logo */}
+            <a href="#home" className="flex items-center gap-2 cursor-pointer shrink-0">
+              <svg width="30" height="30" viewBox="0 0 32 32" fill="none">
+                <path
+                  d="M16 3C16 3 7 12 7 19.5C7 24.1944 11.0294 28 16 28C20.9706 28 25 24.1944 25 19.5C25 12 16 3 16 3Z"
+                  fill="#EFBF3A"
+                />
+                <ellipse cx="16" cy="21" rx="3.5" ry="3.5" fill="#C73E2D" />
+                <path d="M12 10 Q16 6 20 10" stroke="#EFBF3A" strokeWidth="1.5" fill="none" opacity="0.6" />
+              </svg>
+              <div className="flex flex-col leading-none">
+                <span
+                  className={`font-serif italic font-semibold text-[1.2rem] transition-colors duration-300 ${
+                    scrolled ? "text-[#C73E2D]" : "text-white"
+                  }`}
+                >
+                  Bhavani's
+                </span>
+                <div className="h-[1.5px] bg-[#EFBF3A] w-full rounded-full" />
+                <span
+                  className={`font-sans font-black tracking-[0.22em] text-[0.58rem] mt-0.5 transition-colors duration-300 ${
+                    scrolled ? "text-[#2D241F]" : "text-[#EFBF3A]"
+                  }`}
+                >
+                  MASALA
+                </span>
+              </div>
+            </a>
 
-          {/* Desktop Nav */}
-          <nav className="hidden lg:flex items-center gap-8">
-            {links.map((link) => (
-              <a
-                key={link}
-                href={`#${link.toLowerCase()}`}
-                className={`text-sm font-medium transition-colors relative group ${
-                  scrolled ? "text-[#2D241F] hover:text-[#C73E2D]" : "text-[#FFF9F2] hover:text-white"
+            {/* Desktop Nav */}
+            <nav className="hidden lg:flex items-center gap-7">
+              {links.map(({ label, href }) => (
+                <a
+                  key={label}
+                  href={href}
+                  data-testid={`nav-link-${label.toLowerCase()}`}
+                  className={`text-sm font-medium transition-colors relative group ${
+                    scrolled
+                      ? "text-[#2D241F]/80 hover:text-[#C73E2D]"
+                      : "text-white/90 hover:text-white"
+                  }`}
+                >
+                  {label}
+                  <span
+                    className={`absolute -bottom-1 left-0 w-0 h-0.5 rounded-full transition-all duration-300 group-hover:w-full ${
+                      scrolled ? "bg-[#C73E2D]" : "bg-white/80"
+                    }`}
+                  />
+                </a>
+              ))}
+            </nav>
+
+            {/* Right: Cart + Dealer CTA + Mobile Toggle */}
+            <div className="flex items-center gap-3">
+              {/* Cart button */}
+              <button
+                data-testid="button-cart"
+                onClick={() => setIsDrawerOpen(true)}
+                className={`relative p-2 rounded-full transition-all hover:scale-110 ${
+                  scrolled ? "hover:bg-black/8" : "hover:bg-white/15"
                 }`}
               >
-                {link}
-                <span className={`absolute -bottom-1 left-0 w-0 h-0.5 transition-all duration-300 group-hover:w-full rounded-full ${
-                  scrolled ? "bg-[#C73E2D]" : "bg-white"
-                }`}></span>
-              </a>
-            ))}
-          </nav>
+                <ShoppingCart
+                  size={21}
+                  className={`transition-colors ${scrolled ? "text-[#2D241F]" : "text-white"}`}
+                />
+                <AnimatePresence>
+                  {totalItems > 0 && (
+                    <motion.span
+                      key="badge"
+                      initial={{ scale: 0 }}
+                      animate={{ scale: 1 }}
+                      exit={{ scale: 0 }}
+                      className="absolute -top-0.5 -right-0.5 bg-[#C73E2D] text-white text-[9px] font-black w-4 h-4 flex items-center justify-center rounded-full shadow"
+                    >
+                      {totalItems > 9 ? "9+" : totalItems}
+                    </motion.span>
+                  )}
+                </AnimatePresence>
+              </button>
 
-          {/* CTA, Cart & Mobile Toggle */}
-          <div className="flex items-center gap-4">
-            <button
-              onClick={() => setIsDrawerOpen(true)}
-              className="relative p-2 rounded-full hover:bg-black/5 transition-colors"
-            >
-              <ShoppingCart size={22} className={scrolled ? "text-[#2D241F]" : "text-white"} />
-              {totalItems > 0 && (
-                <span className="absolute top-0 right-0 bg-[#C73E2D] text-white text-[10px] font-bold w-4 h-4 flex items-center justify-center rounded-full">
-                  {totalItems}
-                </span>
-              )}
-            </button>
-            <Button className="hidden md:flex bg-[#C73E2D] hover:bg-[#C73E2D]/90 text-white rounded-full px-6 shadow-[0_0_15px_rgba(199,62,45,0.3)] hover:shadow-[0_0_25px_rgba(199,62,45,0.5)] transition-all duration-300">
-              Become a Dealer
-            </Button>
-            <button
-              className={`lg:hidden p-2 ${scrolled ? "text-[#2D241F]" : "text-white"}`}
-              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            >
-              {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
-            </button>
+              <Button
+                data-testid="button-become-dealer"
+                className="hidden md:flex bg-[#C73E2D] hover:bg-[#a83325] text-white rounded-full px-5 py-2 text-sm font-semibold shadow-[0_0_18px_rgba(199,62,45,0.35)] hover:shadow-[0_0_28px_rgba(199,62,45,0.55)] transition-all duration-300 hover:scale-105"
+              >
+                Become a Dealer
+              </Button>
+
+              <button
+                className={`lg:hidden p-2 transition-colors ${scrolled ? "text-[#2D241F]" : "text-white"}`}
+                onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+                data-testid="button-mobile-menu"
+              >
+                {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+              </button>
+            </div>
           </div>
-        </motion.div>
+        </div>
+      </motion.header>
 
-        {/* Mobile Menu */}
+      {/* Mobile full-screen menu */}
+      <AnimatePresence>
         {mobileMenuOpen && (
           <motion.div
-            initial={{ opacity: 0, y: -20 }}
+            key="mobile-menu"
+            initial={{ opacity: 0, y: -30 }}
             animate={{ opacity: 1, y: 0 }}
-            className="lg:hidden fixed inset-0 z-50 bg-[#F8F1E7]/95 backdrop-blur-2xl flex flex-col items-center justify-center p-6 gap-6"
+            exit={{ opacity: 0, y: -20 }}
+            transition={{ duration: 0.3 }}
+            className="fixed inset-0 z-50 flex flex-col items-center justify-center gap-8 p-8"
+            style={{ background: "rgba(248,241,231,0.97)", backdropFilter: "blur(28px)" }}
           >
-            <button className="absolute top-6 right-6 p-2 text-[#2D241F]" onClick={() => setMobileMenuOpen(false)}>
-              <X size={32} />
+            <button
+              className="absolute top-6 right-6 p-2 text-[#2D241F]"
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              <X size={30} />
             </button>
-            {links.map((link) => (
+            {links.map(({ label, href }) => (
               <a
-                key={link}
-                href={`#${link.toLowerCase()}`}
+                key={label}
+                href={href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="text-3xl font-medium text-[#2D241F] hover:text-[#C73E2D] transition-colors"
+                className="text-4xl font-bold text-[#2D241F] hover:text-[#C73E2D] transition-colors"
               >
-                {link}
+                {label}
               </a>
             ))}
-            <Button className="mt-8 bg-[#C73E2D] text-white rounded-full px-8 py-6 text-xl shadow-lg w-full max-w-sm">
+            <button
+              onClick={() => { setIsDrawerOpen(true); setMobileMenuOpen(false); }}
+              className="flex items-center gap-3 text-2xl font-semibold text-[#2D241F] hover:text-[#C73E2D] transition-colors"
+            >
+              <ShoppingCart size={26} /> Cart {totalItems > 0 && `(${totalItems})`}
+            </button>
+            <Button className="mt-4 bg-[#C73E2D] text-white rounded-full px-10 py-6 text-xl shadow-lg w-full max-w-xs font-bold">
               Become a Dealer
             </Button>
           </motion.div>
         )}
-      </div>
-    </motion.header>
+      </AnimatePresence>
+    </>
   );
 }

@@ -5,17 +5,14 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
 import { useState } from "react";
 
-// Context
 import { CartProvider } from "@/contexts/CartContext";
 
-// Components
 import { LoadingScreen } from "@/components/LoadingScreen";
 import { CartDrawer } from "@/components/CartDrawer";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
-import { AmbientParticles } from "@/components/AmbientParticles";
+import { FallingElements } from "@/components/FallingElements";
 
-// Sections
 import { HeroSection } from "@/components/sections/HeroSection";
 import { ProductSection } from "@/components/sections/ProductsSection";
 import { ExperienceSection } from "@/components/sections/ExperienceSection";
@@ -31,17 +28,23 @@ const queryClient = new QueryClient();
 
 function Home() {
   const [isLoading, setIsLoading] = useState(true);
+  const [heroReady, setHeroReady] = useState(false);
+
+  function handleLoadComplete() {
+    setIsLoading(false);
+    setHeroReady(true);
+  }
 
   return (
     <div className="min-h-screen bg-background w-full overflow-x-hidden font-sans">
-      {isLoading && <LoadingScreen onComplete={() => setIsLoading(false)} />}
-      
-      <AmbientParticles />
+      {isLoading && <LoadingScreen onComplete={handleLoadComplete} />}
+
+      <FallingElements />
       <Navbar />
       <CartDrawer />
-      
+
       <main>
-        <HeroSection />
+        <HeroSection heroReady={heroReady} />
         <FeaturesSection />
         <ProductSection />
         <ExperienceSection />
