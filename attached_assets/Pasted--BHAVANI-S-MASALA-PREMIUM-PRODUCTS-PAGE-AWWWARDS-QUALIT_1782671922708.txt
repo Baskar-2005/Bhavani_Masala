@@ -1,0 +1,727 @@
+# BHAVANI'S MASALA — PREMIUM PRODUCTS PAGE (AWWWARDS QUALITY E-COMMERCE EXPERIENCE)
+
+You are an Award-Winning E-Commerce UI/UX Designer, Motion Designer, Product Designer, and Senior Full Stack Developer.
+
+Build a **dedicated Products page** for **Bhavani's Masala** that opens when users click the **"Products"** item in the navigation bar.
+
+This should NOT look like a normal e-commerce page.
+
+It should feel like a premium digital spice marketplace with modern interactions, beautiful animations, AI-powered recommendations, and a warm culinary atmosphere.
+
+Take inspiration from
+
+* Apple Store
+* Nike Store
+* Aesop
+* Whole Foods
+* Spice Story
+* IKEA
+* Awwwards E-Commerce Websites
+
+Use
+
+* React
+* TypeScript
+* TailwindCSS
+* Framer Motion
+* GSAP
+* Lenis
+* Shadcn UI
+* React Hook Form
+* React Query
+* SwiperJS
+* Lucide React
+
+---
+
+# PAGE TRANSITION ⭐⭐⭐⭐⭐
+
+When clicking **Products** in the navigation,
+
+Do NOT instantly switch pages.
+
+Create a premium transition.
+
+Example
+
+Navigation Click
+
+↓
+
+Spice particles spread across the screen
+
+↓
+
+Warm golden overlay appears
+
+↓
+
+Product shelves animate into view
+
+↓
+
+Cards load with stagger animation
+
+↓
+
+Filters slide in
+
+↓
+
+Products fade beautifully
+
+Everything should feel cinematic.
+
+---
+
+# PAGE LAYOUT
+
+Top Hero Banner
+
+↓
+
+Sticky Category Navigation
+
+↓
+
+Search + Filters
+
+↓
+
+Featured Products
+
+↓
+
+Product Grid
+
+↓
+
+AI Recommendation Section
+
+↓
+
+Recently Viewed
+
+↓
+
+Recipe Suggestions
+
+↓
+
+Frequently Bought Together
+
+↓
+
+Newsletter
+
+↓
+
+Footer
+
+---
+
+# PRODUCTS HERO
+
+Background
+
+Warm wooden kitchen.
+
+Traditional spice bowls.
+
+Morning sunlight.
+
+Floating curry leaves.
+
+Steam rising.
+
+Headline
+
+## Authentic Flavours for Every Kitchen
+
+Subheading
+
+Discover handcrafted spice blends made from premium ingredients that bring every meal to life.
+
+Animated spice particles.
+
+---
+
+# STICKY FILTER BAR ⭐⭐⭐⭐⭐
+
+Create a premium sticky filter section.
+
+Glassmorphism
+
+Rounded
+
+Soft shadow
+
+Sticky while scrolling
+
+Include
+
+Search Products
+
+Category
+
+Price Range Slider
+
+Packaging Size
+
+Availability
+
+Spice Level
+
+Cuisine
+
+Popularity
+
+Best Selling
+
+Newest
+
+Export Products
+
+Reset Filters
+
+Sort By
+
+Newest
+
+Popular
+
+Price Low to High
+
+Price High to Low
+
+Alphabetical
+
+---
+
+# CATEGORY CHIPS
+
+Beautiful animated chips
+
+All Products
+
+Chili Powder
+
+Turmeric
+
+Coriander
+
+Sambar Powder
+
+Rasam Powder
+
+Chicken Masala
+
+Mutton Masala
+
+Biryani Masala
+
+Pepper Powder
+
+Garam Masala
+
+Kitchen Essentials
+
+Hover
+
+Lift
+
+Glow
+
+Ripple
+
+---
+
+# PRODUCT GRID ⭐⭐⭐⭐⭐
+
+Responsive masonry/grid layout.
+
+Large premium cards.
+
+Each card contains
+
+High-quality product image
+
+Product Name
+
+Category
+
+Short Description
+
+Google Rating
+
+Weight Options
+
+Price
+
+Discount Badge
+
+Best Seller Badge
+
+Organic Badge
+
+Quick View
+
+Wishlist
+
+Compare
+
+Add to Cart
+
+Hover animation
+
+Product lifts.
+
+Glass reflection moves.
+
+Spice particles appear.
+
+Image slowly zooms.
+
+---
+
+# PRODUCT DETAIL MODAL ⭐⭐⭐⭐⭐
+
+When clicking a product,
+
+Open a full-screen premium modal.
+
+Left Side
+
+Large product image
+
+360° rotation
+
+Zoom
+
+Image Gallery
+
+Packaging Preview
+
+Right Side
+
+Product Name
+
+Rating
+
+Price
+
+Description
+
+Ingredients
+
+Origin
+
+Shelf Life
+
+Nutritional Information
+
+Health Benefits
+
+Storage Instructions
+
+Usage Suggestions
+
+Recipe Pairing
+
+---
+
+# SIZE SELECTION
+
+Beautiful animated pills.
+
+Available Sizes
+
+50g
+
+100g
+
+200g
+
+500g
+
+1kg
+
+Bulk Order
+
+Each size updates
+
+Price
+
+Availability
+
+Estimated Delivery
+
+---
+
+# QUANTITY SELECTOR
+
+Modern animated selector.
+
+Minus
+
+Current Quantity
+
+Plus
+
+Smooth scaling animations.
+
+---
+
+# ADD TO CART ⭐⭐⭐⭐⭐
+
+Large premium CTA.
+
+Hover
+
+Warm glow
+
+Ripple
+
+Cart icon animation
+
+Click
+
+Button transforms into
+
+✔ Added to Cart
+
+Mini cart slides from the right.
+
+Product flies into cart.
+
+---
+
+# MINI CART
+
+Glassmorphism drawer.
+
+Product Image
+
+Name
+
+Size
+
+Quantity
+
+Price
+
+Remove
+
+Subtotal
+
+Checkout
+
+Continue Shopping
+
+Coupon
+
+---
+
+# AI RECOMMENDATIONS ⭐⭐⭐⭐⭐
+
+After selecting or adding products,
+
+show an intelligent recommendation section.
+
+Headline
+
+## AI Recommended For Your Taste
+
+Examples
+
+Selected
+
+Chicken Masala
+
+AI Suggests
+
+Turmeric Powder
+
+Pepper Powder
+
+Garam Masala
+
+Ginger Garlic Paste
+
+Curry Powder
+
+Each recommendation explains WHY.
+
+Example
+
+"Frequently paired with Chicken Masala for richer flavour."
+
+"Customers who purchased this also bought..."
+
+"Perfect for preparing traditional biryani."
+
+Use animated recommendation cards.
+
+---
+
+# FREQUENTLY BOUGHT TOGETHER
+
+Beautiful horizontal cards.
+
+Selected Product
+
+*
+
+Suggested Product
+
+*
+
+Suggested Product
+
+↓
+
+Bundle Price
+
+Add Bundle to Cart
+
+---
+
+# RECIPE SUGGESTIONS
+
+When selecting products,
+
+recommend recipes.
+
+Example
+
+Chicken Masala
+
+↓
+
+Chicken Curry
+
+Biryani
+
+Pepper Chicken
+
+Gravy
+
+↓
+
+View Recipe
+
+Recipe opens beautifully.
+
+Ingredients highlighted.
+
+Selected products already checked.
+
+---
+
+# PRODUCT COMPARISON
+
+Allow selecting products.
+
+Compare
+
+Ingredients
+
+Heat Level
+
+Aroma
+
+Best Use
+
+Shelf Life
+
+Price
+
+Customer Rating
+
+---
+
+# SEARCH EXPERIENCE
+
+Instant search.
+
+As user types
+
+Suggestions appear.
+
+Images.
+
+Categories.
+
+Recipes.
+
+Products.
+
+No page reload.
+
+---
+
+# QUICK VIEW
+
+Hover card
+
+↓
+
+Quick View
+
+↓
+
+Popup
+
+↓
+
+Add to Cart
+
+Without leaving page.
+
+---
+
+# PRODUCT BADGES
+
+Best Seller
+
+New Arrival
+
+Organic
+
+Export Quality
+
+Most Popular
+
+Limited Stock
+
+Traditional Recipe
+
+Chef's Choice
+
+---
+
+# CUSTOMER REVIEWS
+
+Product-specific reviews.
+
+Images.
+
+Ratings.
+
+Verified Purchase.
+
+Animated carousel.
+
+---
+
+# RELATED PRODUCTS
+
+Based on
+
+Category
+
+User activity
+
+Cart
+
+Recently Viewed
+
+Trending
+
+---
+
+# RECENTLY VIEWED
+
+Beautiful carousel.
+
+Smooth animation.
+
+---
+
+# DEALER ENQUIRY
+
+Bulk order button.
+
+Dealer Pricing.
+
+MOQ.
+
+Export enquiry.
+
+---
+
+# MICRO ANIMATIONS
+
+• Spice particles appear on hover.
+
+• Curry leaves drift across the page occasionally.
+
+• Product images gently zoom.
+
+• Buttons ripple softly.
+
+• Cards lift naturally.
+
+• Quantity buttons bounce slightly.
+
+• Cart icon animates when items are added.
+
+• AI recommendation cards slide in with staggered motion.
+
+• Filter chips glow on selection.
+
+• Smooth page transitions powered by Framer Motion.
+
+---
+
+# EXCLUSIVE FEATURES ⭐⭐⭐⭐⭐
+
+AI Product Recommendation Engine
+
+Recipe Recommendation System
+
+Flavor Pairing Suggestions
+
+Frequently Bought Together
+
+Compare Products
+
+Wishlist
+
+Recently Viewed
+
+Quick View
+
+360° Product Viewer
+
+Zoom Lens
+
+Bulk Order Portal
+
+Dealer Registration
+
+Export Inquiry
+
+Download Product Catalogue
+
+Floating WhatsApp Ordering
+
+Sticky Cart
+
+Dark / Light Mode
+
+Glassmorphism UI
+
+Responsive Design
+
+SEO Optimized
+
+Accessibility 100
+
+Performance 95+
+
+---
+
+# FINAL GOAL
+
+Create a Products page that feels like exploring a premium culinary boutique rather than browsing a standard online store. Every interaction—from filtering and product discovery to AI-powered recommendations and recipe pairing—should make users feel guided, inspired, and confident in their purchase. The page should be elegant, highly interactive, beautifully animated, and polished enough to stand alongside the best premium e-commerce experiences in the world.

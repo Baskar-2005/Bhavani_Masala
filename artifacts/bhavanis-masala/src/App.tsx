@@ -25,6 +25,8 @@ import { GallerySection } from "@/components/sections/GallerySection";
 import { ReviewsSection } from "@/components/sections/ReviewsSection";
 import { ExportAndDealerSection } from "@/components/sections/ExportAndDealerSection";
 
+import ProductsPage from "@/pages/products";
+
 const queryClient = new QueryClient();
 
 function Home() {
@@ -71,6 +73,7 @@ function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
+      <Route path="/products" component={ProductsPage} />
       <Route component={NotFound} />
     </Switch>
   );

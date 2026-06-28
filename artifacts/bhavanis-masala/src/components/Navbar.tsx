@@ -3,19 +3,21 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ShoppingCart } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useCartContext } from "@/contexts/CartContext";
+import { useLocation } from "wouter";
 
 const links = [
-  { label: "Home", href: "#home" },
-  { label: "Products", href: "#products" },
-  { label: "Recipes", href: "#recipes" },
-  { label: "Gallery", href: "#gallery" },
-  { label: "About", href: "#about" },
+  { label: "Home", href: "/", isRoute: true },
+  { label: "Products", href: "/products", isRoute: true },
+  { label: "Recipes", href: "/#recipes" },
+  { label: "Gallery", href: "/#gallery" },
+  { label: "About", href: "/#about" },
 ];
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const { totalItems, setIsDrawerOpen } = useCartContext();
+  const [location, setLocation] = useLocation();
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY >= 80);
@@ -44,7 +46,11 @@ export function Navbar() {
             }
           >
             {/* Logo */}
-            <a href="#home" className="flex items-center gap-2 cursor-pointer shrink-0">
+            <a 
+              onClick={(e) => { e.preventDefault(); setLocation('/'); }} 
+              href="/" 
+              className="flex items-center gap-2 cursor-pointer shrink-0"
+            >
               <svg width="30" height="30" viewBox="0 0 32 32" fill="none">
                 <path
                   d="M16 3C16 3 7 12 7 19.5C7 24.1944 11.0294 28 16 28C20.9706 28 25 24.1944 25 19.5C25 12 16 3 16 3Z"
@@ -74,10 +80,16 @@ export function Navbar() {
 
             {/* Desktop Nav */}
             <nav className="hidden lg:flex items-center gap-7">
-              {links.map(({ label, href }) => (
+              {links.map(({ label, href, isRoute }) => (
                 <a
                   key={label}
                   href={href}
+                  onClick={(e) => {
+                    if (isRoute) {
+                      e.preventDefault();
+                      setLocation(href);
+                    }
+                  }}
                   data-testid={`nav-link-${label.toLowerCase()}`}
                   className={`text-sm font-medium transition-colors relative group ${
                     scrolled
@@ -161,11 +173,17 @@ export function Navbar() {
             >
               <X size={30} />
             </button>
-            {links.map(({ label, href }) => (
+            {links.map(({ label, href, isRoute }) => (
               <a
                 key={label}
                 href={href}
-                onClick={() => setMobileMenuOpen(false)}
+                onClick={(e) => {
+                  if (isRoute) {
+                    e.preventDefault();
+                    setLocation(href);
+                  }
+                  setMobileMenuOpen(false);
+                }}
                 className="text-4xl font-bold text-[#2D241F] hover:text-[#C73E2D] transition-colors"
               >
                 {label}
