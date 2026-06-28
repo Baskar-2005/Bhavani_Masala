@@ -3,8 +3,14 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
+import { useState } from "react";
+
+// Context
+import { CartProvider } from "@/contexts/CartContext";
 
 // Components
+import { LoadingScreen } from "@/components/LoadingScreen";
+import { CartDrawer } from "@/components/CartDrawer";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { AmbientParticles } from "@/components/AmbientParticles";
@@ -24,10 +30,15 @@ import { ExportAndDealerSection } from "@/components/sections/ExportAndDealerSec
 const queryClient = new QueryClient();
 
 function Home() {
+  const [isLoading, setIsLoading] = useState(true);
+
   return (
     <div className="min-h-screen bg-background w-full overflow-x-hidden font-sans">
+      {isLoading && <LoadingScreen onComplete={() => setIsLoading(false)} />}
+      
       <AmbientParticles />
       <Navbar />
+      <CartDrawer />
       
       <main>
         <HeroSection />
@@ -59,12 +70,14 @@ function Router() {
 function App() {
   return (
     <QueryClientProvider client={queryClient}>
-      <TooltipProvider>
-        <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
-          <Router />
-        </WouterRouter>
-        <Toaster />
-      </TooltipProvider>
+      <CartProvider>
+        <TooltipProvider>
+          <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
+            <Router />
+          </WouterRouter>
+          <Toaster />
+        </TooltipProvider>
+      </CartProvider>
     </QueryClientProvider>
   );
 }
